@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <!-- Background -->
+  <rect width="1024" height="1024" rx="224" fill="#F7F6F2"/>
+
+  <!-- Return arrow circle - the core brand symbol -->
+  <!-- Outer circle arc (270 degrees) -->
+  <path d="M 512 192
+           A 320 320 0 1 1 192 512"
+        fill="none"
+        stroke="#1A6B5A"
+        stroke-width="56"
+        stroke-linecap="round"/>
+
+  <!-- Arrow head pointing to complete the circle -->
+  <polygon points="192,400 192,600 280,512" fill="#1A6B5A"/>
+
+  <!-- Small dot at the start point (top center) - represents the meal/return point -->
+  <circle cx="512" cy="192" r="32" fill="#E08A52"/>
+</svg>

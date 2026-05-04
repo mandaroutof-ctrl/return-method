@@ -1,0 +1,19 @@
+services:
+  - type: web
+    name: returnmethod-api
+    runtime: node
+    region: eu-west  # UK-first: low latency for UK users
+    rootDir: backend
+    buildCommand: npm install
+    startCommand: node server.js
+    plan: starter
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: ANTHROPIC_API_KEY
+        sync: false  # Set manually in Render dashboard
+      - key: RM_API_KEY
+        sync: false  # Set manually — must match app.json extra.rmApiKey
+      - key: ALLOWED_ORIGIN
+        value: https://returnmethod.app
+    healthCheckPath: /health

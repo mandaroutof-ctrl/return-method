@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 200 200">
+  <!-- Return arrow circle - splash variant (no background, transparent) -->
+  <path d="M 100 25
+           A 75 75 0 1 1 25 100"
+        fill="none"
+        stroke="#1A6B5A"
+        stroke-width="12"
+        stroke-linecap="round"/>
+
+  <!-- Arrow head -->
+  <polygon points="25,78 25,122 46,100" fill="#1A6B5A"/>
+
+  <!-- Return point dot -->
+  <circle cx="100" cy="25" r="8" fill="#E08A52"/>
+</svg>

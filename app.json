@@ -1,0 +1,78 @@
+{
+  "expo": {
+    "name": "ReturnMethod",
+    "slug": "return-method",
+    "version": "1.1.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "automatic",
+    "scheme": "returnmethod",
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#F7F6F2"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.returnmethod.app",
+      "buildNumber": "6",
+      "infoPlist": {
+        "CFBundleDisplayName": "ReturnMethod",
+        "NSHealthShareUsageDescription": "ReturnMethod reads your weight from Apple Health to track your progress automatically.",
+        "NSHealthUpdateUsageDescription": "ReturnMethod saves weight entries you log to Apple Health so all your health data stays in one place.",
+        "ITSAppUsesNonExemptEncryption": false
+      },
+      "entitlements": {
+        "com.apple.developer.healthkit": true,
+        "com.apple.developer.applesignin": ["Default"]
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#F7F6F2",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "versionCode": 6,
+      "package": "com.returnmethod.app",
+      "permissions": [
+        "android.permission.health.READ_WEIGHT",
+        "android.permission.health.WRITE_WEIGHT"
+      ]
+    },
+    "web": {
+      "favicon": "./assets/favicon.png",
+      "bundler": "metro"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-image",
+      "expo-secure-store",
+      "expo-sharing",
+      "react-native-health-connect",
+      "expo-localization",
+      "expo-notifications",
+      "expo-apple-authentication",
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "ReturnMethod accesses your photos to attach meal images to your log.",
+          "cameraPermission": "ReturnMethod uses your camera to photograph meals."
+        }
+      ],
+    ],
+    "extra": {
+      "apiUrl": "https://returnmethod-api.onrender.com",
+      "rmApiKey": "-QaYeJ7YeC4K8tespS1acn9oa48tJYWuFNQvMv8fB3E",
+      "eas": {
+        "projectId": "96bb774d-bf4a-4818-bc1d-f7837314712a"
+      },
+      "router": {}
+    },
+    "runtimeVersion": {
+      "policy": "appVersion"
+    },
+    "owner": "radly_0907"
+  }
+}
